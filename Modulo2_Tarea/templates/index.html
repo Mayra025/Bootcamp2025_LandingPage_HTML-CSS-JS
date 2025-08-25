@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASA Explorer</title>
+    <link rel="stylesheet" href="../static/css/styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>👨‍🚀 NASA Explorer</h1>
+        <p id="fechaHoy"></p>
+
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#apod"> ✨ Imagen del Día </a></li>
+            <li><a href="#mars"> ✨ Marte hoy</a></li>
+            <li><a href="#asteroids"> ✨ Asteroides Cercanos</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="apod">
+            <h2>📷 Imagen del Día 📷</h2>
+            <img id="apodImage" src="" alt="NASA APOD">
+            <h3 id="apodTitle"></h3>
+            <p id="apodDescription"></p>
+        </section>
+
+        <section id="mars">
+            <h2>🛰️ Fotos de Marte 🛰️</h2>
+            <div id="marsPhotos" class="grid"></div>
+        </section>
+
+        <section id="asteroids">
+            <h2>🚀 Asteroides Cercanos a la Tierra 🚀</h2>
+            <ul id="asteroidList"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Mayra Pachacama. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="../static/js/nasaApi.js"></script>
+</body>
+
+</html>
